@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=C:\Users\Blue Lemons\Desktop\study materials\projects\ipfsp2\ipfs-faas-edge-demo\cli\target\release\build\mime_guess-0bfd9598ae34233e\out\mime_types_generated.rs

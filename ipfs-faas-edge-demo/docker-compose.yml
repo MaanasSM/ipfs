@@ -1,0 +1,43 @@
+# version: '3.8'
+
+services:
+  ipfs:
+    build:
+      context: ./infra/ipfs
+    ports:
+      - "4001:4001"
+      - "5001:5001"
+    volumes:
+      - ipfs_data:/data/ipfs
+    networks:
+      - ipfs_faas_network
+
+  scheduler:
+    build:
+      context: ./infra/scheduler
+    environment:
+      - BOOT_PEER=${BOOT_PEER}
+    networks:
+      - ipfs_faas_network
+
+  worker:
+    build:
+      context: ./infra/worker
+    environment:
+      - BOOT_PEER=${BOOT_PEER}
+      - NODE_LABEL=${NODE_LABEL}
+    networks:
+      - ipfs_faas_network
+
+  contract:
+    build:
+      context: ./infra/contract
+    networks:
+      - ipfs_faas_network
+
+networks:
+  ipfs_faas_network:
+    driver: bridge
+
+volumes:
+  ipfs_data:

@@ -1,0 +1,1 @@
+C:\Users\Blue\ Lemons\Desktop\study\ materials\projects\ipfsp2\ipfs-faas-edge-demo\cli\target\release\deff.exe: C:\Users\Blue\ Lemons\Desktop\study\ materials\projects\ipfsp2\ipfs-faas-edge-demo\cli\src\main.rs

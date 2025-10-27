@@ -1,0 +1,1 @@
+C:\Users\Blue\ Lemons\Desktop\study\ materials\projects\ipfsp2\ipfs-faas-edge-demo\examples\json_transform\target\wasm32-wasip1\release\json_transform.wasm: C:\Users\Blue\ Lemons\Desktop\study\ materials\projects\ipfsp2\ipfs-faas-edge-demo\examples\json_transform\src\lib.rs

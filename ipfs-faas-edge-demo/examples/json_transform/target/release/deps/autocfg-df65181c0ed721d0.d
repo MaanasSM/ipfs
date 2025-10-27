@@ -1,0 +1,10 @@
+C:\Users\Blue Lemons\Desktop\study materials\projects\ipfsp2\ipfs-faas-edge-demo\examples\json_transform\target\release\deps\autocfg-df65181c0ed721d0.d: C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+C:\Users\Blue Lemons\Desktop\study materials\projects\ipfsp2\ipfs-faas-edge-demo\examples\json_transform\target\release\deps\libautocfg-df65181c0ed721d0.rlib: C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+C:\Users\Blue Lemons\Desktop\study materials\projects\ipfsp2\ipfs-faas-edge-demo\examples\json_transform\target\release\deps\libautocfg-df65181c0ed721d0.rmeta: C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs:
+C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs:
+C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs:
+C:\Users\Blue\ Lemons\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs:

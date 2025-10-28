@@ -7,6 +7,7 @@ services:
     ports:
       - "4001:4001"
       - "5001:5001"
+      - "8080:8080"
     volumes:
       - ipfs_data:/data/ipfs
     networks:
